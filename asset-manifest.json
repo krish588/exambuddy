@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/exambuddy/static/css/main.b4ecbaf6.css",
+    "main.js": "/exambuddy/static/js/main.122972c0.js",
+    "static/js/238.6aa99ae8.chunk.js": "/exambuddy/static/js/238.6aa99ae8.chunk.js",
+    "static/media/user.svg": "/exambuddy/static/media/user.07b8f5eb3bd18f2cf0ea14a16c7beea8.svg",
+    "static/media/email.svg": "/exambuddy/static/media/email.b9b32ebe5f1973ada6e701d5c9af4914.svg",
+    "static/media/close.svg": "/exambuddy/static/media/close.e5dc2726bb5c9ca2f4b5.svg",
+    "static/media/password.svg": "/exambuddy/static/media/password.e7d96b885667ee84356bdc6555d5a110.svg",
+    "index.html": "/exambuddy/index.html",
+    "static/media/check.svg": "/exambuddy/static/media/check.9c6231f9da03af5f0a5b.svg",
+    "static/media/logo.svg": "/exambuddy/static/media/logo.86069de4adcdb8b28d012671f69763d8.svg",
+    "static/media/tik.svg": "/exambuddy/static/media/tik.02de272a9323ceb46038.svg",
+    "main.b4ecbaf6.css.map": "/exambuddy/static/css/main.b4ecbaf6.css.map",
+    "main.122972c0.js.map": "/exambuddy/static/js/main.122972c0.js.map",
+    "238.6aa99ae8.chunk.js.map": "/exambuddy/static/js/238.6aa99ae8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b4ecbaf6.css",
+    "static/js/main.122972c0.js"
+  ]
+}
